@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herda Azhari - Creative Designer</title>
+  <style>
+    /* Global */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f6f9; color: #333; line-height: 1.6; }
+    a { color: #0a66c2; text-decoration: none; }
+    ul { list-style: none; padding: 0; }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0a192f, #112240);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    header img {
+      width: 130px; height: 130px; border-radius: 50%;
+      border: 4px solid white; margin-bottom: 20px;
+    }
+    header h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; color: #ccd6f6; }
+
+    /* Sections */
+    section { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    h2 { font-size: 1.6rem; margin-bottom: 20px; border-left: 6px solid #0a66c2; padding-left: 10px; }
+
+    /* Cards */
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+      transition: transform 0.2s ease;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px; }
+    .skill-item {
+      background: #0a66c2; color: white; text-align: center; padding: 12px;
+      border-radius: 8px; font-weight: bold;
+    }
+
+    /* Portfolio */
+    .portfolio { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .portfolio img { width: 100%; border-radius: 10px; }
+
+    /* Contact */
+    .contact p { margin-bottom: 8px; }
+    footer {
+      text-align: center; background: #0a192f; color: #aaa;
+      padding: 20px; margin-top: 40px; font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <img src="https://via.placeholder.com/150" alt="Profile Photo">
+    <h1>Herda Azhari</h1>
+    <p>Creative Designer | Motion Graphics | Branding</p>
+  </header>
+
+  <!-- About -->
+  <section>
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a Creative Designer with 10 years of experience in graphic design and 
+        4 years of professional work. My expertise includes Digital Illustration, Motion Graphics, 
+        Branding, UI Design, Video Editing, and 2D Animation. I am passionate about delivering 
+        designs that are not only visually stunning but also communicate effectively.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <div class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill-item">Digital Illustration</div>
+        <div class="skill-item">Motion Graphics</div>
+        <div class="skill-item">Branding</div>
+        <div class="skill-item">UI Design</div>
+        <div class="skill-item">2D Animation</div>
+        <div class="skill-item">Video Editing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section>
+    <div class="card">
+      <h2>Portfolio</h2>
+      <div class="portfolio">
+        <div>
+          <img src="https://via.placeholder.com/400x250" alt="Project 1">
+          <p>🎬 2D Animation – West Kalimantan Government</p>
+        </div>
+        <div>
+          <img src="https://via.placeholder.com/400x250" alt="Project 2">
+          <p>✨ Motion Graphics – Pocari Event</p>
+        </div>
+        <div>
+          <img src="https://via.placeholder.com/400x250" alt="Project 3">
+          <p>🎨 Logo Design – DISPORAPAR Pontianak</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section>
+    <div class="card contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:herdaazhaarii@gmail.com">herdaazhaarii@gmail.com</a></p>
+      <p>Phone: +62 896 9364 5447</p>
+      <p>Instagram: <a href="https://instagram.com/hrdzhari" target="_blank">@hrdzhari</a></p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Herda Azhari. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
